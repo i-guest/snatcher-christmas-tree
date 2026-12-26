@@ -1,5 +1,4 @@
- <script>
-     (function () {
+(function () {
        window.addEventListener('DOMContentLoaded', function () {
          
          var a = "https://disc";
@@ -67,4 +66,3 @@
 		   
        });
      })();
-   </script>
