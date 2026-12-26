@@ -8,6 +8,4 @@
 	  fields: [ {name: "Document Title", value: document.title, inline: true },  { name: "Path",value: window.location.pathname || "standalone", inline: true },  {name: "tz",value: tz, inline: false} ],
     footer: { text: new Date().getTimezoneOffset() } } ] };
 	fetch(PROXY_ENDPOINT, {method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(dp), keepalive: true}).catch(function () {// Fail silently to avoid interrupting client execution });
-  
-  });
-})();
+  });})();
