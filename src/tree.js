@@ -1,8 +1,5 @@
 // @module key=tree order=42
-// The candle tree. A 40 m fir behind the arena: snow-laden boughs, ~400 candles, glass and brass, and a star.
-//  - Slams shake it: boughs whip, snow falls off them for good, candles gutter and relight by themselves.
-//  - Phase 2: the candles die from star to root, then the whole tree burns.
-//  - Every death hangs one more caged helm with a cold light on it. Win, and all those lights are set free.
+
 import * as THREE from 'three';
 import { TREE } from './layout.js';
 import { wind } from './wind.js';
